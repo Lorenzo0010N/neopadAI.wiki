@@ -1,13 +1,16 @@
 
 # Hi this is Neopad
 
-visit our web page
+## visit our web page
 [neopad.it](https://www.neopad.it)
 
-explore projects 
+## visit our code
+[gitHub](https://github.com/Lorenzo0010N/neopadAI/tree/main)
+
+## explore projects 
 [projects](https://www.neopad.it/progetti)
 
-explore code libraries 
+## explore code libraries 
 [library](https://www.neopad.it/library)
 
 We create very simple AI and much more:
@@ -18,6 +21,6 @@ We create very simple AI and much more:
 
 * JS codes
 
-etc..
+ecc..
 
 and all this for free
